@@ -1,0 +1,22 @@
+USS CYCLOPS, REAL MATERIAL
+photos/  U.S. Navy photos, public domain, from the Navy photo mirror on ibiblio.org (about 740 px wide, crop the caption strip)
+  h55549, n13451, i01063, h76012 = USS Cyclops (h76012: coaling USS South Carolina, 1914)
+  h50636 = Earnest Randolph Crammer, Seaman; h92095 = Roy Stuart Merriam, Coxswain (both lost on Cyclops)
+  h52365, h69825 = sister ship USS Jupiter. ALWAYS label as Jupiter.
+blueprints/  from archive.org: bp1909, cover1909 (1909 builder's inboard profile), bp1916, cover1916 (1916 Booklet of General Plans; cover1916 is the best photo of the ship)
+film/  archive.org: roughsea (about 1900, starts after 6 s title), panama1910, sailors1917, rio1921. None of it shows Cyclops, so never caption it as her.
+  Also available: "Transports" (1919), archive.org item 24-7r-1-9, reel 7 has rough sea.
+fonts/  Google Fonts, open licence: League Gothic (headlines), Libre Caslon (quotes, small text), Courier Prime (documents), Libre Franklin
+source/  look.py draws the sample, lsnd.py makes its sound. Paths point at /tmp/c2.
+Sample sound: sea, wind, radio and morse are real CC0 recordings; the metal groan and low hits are synthesized.
+  battleship1917 was dropped: it carries a British Pathe watermark, so it is not free to use.
+  h44371, h41767, h02473, h42510 = German submarine U-152 and a ship it sank, 1918 (Navy photos, public domain). U-152 had nothing to do with Cyclops, never say it did.
+  octopus-engraving-montfort.jpg = Pierre Denys de Montfort's giant octopus engraving, public domain, Wikimedia Commons
+  h92095 (Merriam): cap reads U.S.S. San Diego, an earlier ship.
+source/hook2.py draws the hook, hsnd.py makes its sound.
+
+FULL VIDEO (added 2026-12-27)
+photos/more/  h52366, h81339 = sister ship USS Jupiter; h99778 = USS Orion (similar ship); proteus, nereus = sister ships USS Proteus and USS Nereus; fdr = Franklin D. Roosevelt, 1913. From the ibiblio Navy photo mirror and Wikimedia Commons, U.S. Navy / Library of Congress images. The Commons licence pages could not be opened from here.
+film  "Transports" (1919), archive.org item 24-7r-1-9: rough sea, destroyers, officers on deck, New York. None of it shows Cyclops or her captain.
+source/  pt2.py to pt7.py draw Parts 2 to 7 (kit2.py = shared tools, tm.py = spoken word times). chk.py lists any caption tied to a word outside its shot: run it before every render. ev.py + full_snd.py make the sound. Working paths are under /tmp/c2.
+The underwater wreck shots are illustrations made from real photos of Cyclops and are labelled on screen.

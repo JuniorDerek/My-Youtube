@@ -1,0 +1,1 @@
+Vertical Short: v.py draws it from the Part 1 scenes (python3 v.py k 12 for k=0..11), sound cut from the finished Part 1 mix (/tmp/c2/h.wav) at the SEG times. Same credits as the full video.
