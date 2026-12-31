@@ -1,0 +1,1 @@
+Work dir /tmp/sh19. Order: av.py (chase 0-140, over 0-112, solo 0-38, scale 60, 20 samples; needs bpy) -> snd.sh -> v.py k 12 for k=0..11 -> join. Needs hook2v.py and look.py from the Cyclops Short in /tmp/sh. Bombers are a 3D recreation. Mariner photo: U.S. Navy. Sea film: same public domain film as the Cyclops video.

@@ -1,0 +1,3 @@
+Convert to 48 kHz stereo wav, then point SFX at that folder for snd.py.
+CC0, The Designer's Choice UCS Collection by Nicholas A. Judy, archive.org: avenger, squadron, cargo (Aircraft); amtune, ambuzz, morse (Communications); wind (Wind); stopwatch (Clocks). amtune is not used (may hold broadcast fragments).
+Public domain mark: sea.mp3, archive.org item aporee_21454_24936 (Kostrena, Croatia).
