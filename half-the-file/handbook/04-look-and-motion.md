@@ -56,6 +56,10 @@ Blender from Python (`pip install bpy`), Cycles on the processor. Free, slow, wo
 - Blender's own fire simulator fails in this build. Use `engine/three-d/fire2d.py`.
 - A 3D plane and a matching sea and sky are in `engine/three-d/`.
 
+## Motion graphics
+
+For the biggest moment of a part, the words can turn into the picture. Chapter 9 teaches it, and `tools/moves.py` does it (*pending verdict*).
+
 ## Before anyone sees it
 
 1. Contact sheet of every shot (`film.stills()`), and look at it.

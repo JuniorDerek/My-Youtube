@@ -15,12 +15,13 @@ How our YouTube mystery channel works: the style, the scripts, the voice, the lo
 | [6. Making a video](handbook/06-making-a-video.md) | every step in order |
 | [7. Title, thumbnail, publishing](handbook/07-title-thumbnail-publishing.md) | packaging, upload, Shorts, numbers |
 | [8. What we've made and learned](handbook/08-story-so-far.md) | the story so far |
+| [9. Cinetic motion](handbook/09-cinetic-motion.md) | words that turn into pictures: the rules, the moves, how to check them |
 
 | Folder | |
 |---|---|
 | `templates/` | empty script, description, upload checklist |
 | `examples/` | the scripts of our published videos, thumbnails |
-| `tools/` | word timing, script check, voice check, subtitles, drawing kit, sound mixer, demo |
+| `tools/` | word timing, script check, voice check, subtitles, drawing kit, motion moves, sound mixer, demos |
 | `engine/` | the code of the published videos |
 | `branding/` | profile picture, banner, description |
 

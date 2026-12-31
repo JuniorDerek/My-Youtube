@@ -10,7 +10,7 @@ From an idea on 24 December 2026 to a named channel, two published videos, two S
 | 27 Dec | USS Cyclops: new look, 7 parts, full 10:39 video. Red "HE WAS WARNED" thumbnail |
 | 28 to 29 Dec | Topic research for video 3. New rule: read the rivals first. Three drafts of the script until it stopped sounding like AI. 10 parts recorded in one night |
 | 30 Dec | Video 3 finished, 16:01. Cyclops public. First Short (Cyclops, 57 s). Second Short (Flight 19, 56 s, with 3D planes). Script for video 4 |
-| 31 Dec | Video 4: 10 parts recorded, first opening built, then a new look and sound sample |
+| 31 Dec | Video 4: 10 parts recorded, first opening built, then a new look and sound sample, and a 27 second test of cinetic motion (chapter 9) |
 
 Video 3 and 4's scripts and code will be added here once they're public.
 
@@ -34,6 +34,7 @@ Video 3 and 4's scripts and code will be added here once they're public.
 ## Still open
 
 - Verdict on the new look and sound sample (video 4). If yes: remake its opening that way, then the other nine parts, and remove "pending" from chapters 4 and 5.
+- Verdict on the cinetic motion test. If yes: one passage in each part of video 4, and remove "pending" from chapters 4 and 9. If no: write why in chapter 9.
 - Numbers for Cyclops 48 hours after publishing.
 - First playlist when three videos are public.
 - The other niches: not started.

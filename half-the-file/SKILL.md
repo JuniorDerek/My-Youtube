@@ -18,6 +18,7 @@ Always: `handbook/01-channel.md`, and `handbook/08-story-so-far.md` for where th
 | Topic, angle, hook, script | `handbook/02-script-style.md`, then one script in `examples/` |
 | Recording, checking audio | `handbook/03-voice.md` |
 | Scenes, fonts, 3D | `handbook/04-look-and-motion.md` |
+| Motion graphics, words that turn into pictures | `handbook/09-cinetic-motion.md`, `tools/moves.py` |
 | Sound, music | `handbook/05-sound.md` |
 | Building, exporting | `handbook/06-making-a-video.md`, `tools/demo/demo.py` |
 | Title, thumbnail, description, upload, Shorts, numbers | `handbook/07-title-thumbnail-publishing.md` |
